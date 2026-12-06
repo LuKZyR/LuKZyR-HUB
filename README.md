@@ -3,12 +3,12 @@
 <img src="assets/banner.svg" width="100%" alt="LuKZyR HUB — Votre centre de modules Windows">
 
 [![Windows x64](https://img.shields.io/badge/Windows-x64-1688D5?style=flat-square&logo=windows&logoColor=white)](docs/installation.md)
-[![Build](https://img.shields.io/badge/build-0.9.5-8264E8?style=flat-square)](CHANGELOG.md)
+[![Build](https://img.shields.io/badge/version-v0.1-8264E8?style=flat-square)](CHANGELOG.md)
 [![Statut](https://img.shields.io/badge/statut-pr%C3%A9version-64748B?style=flat-square)](CHANGELOG.md)
 
 **Un seul endroit pour retrouver les outils LuKZyR.**
 
-[Versions et téléchargements](https://github.com/LuKZyR/LuKZyR-HUB/releases) · [Installation](docs/installation.md) · [Assistance](https://github.com/LuKZyR/LuKZyR-HUB/issues)
+[Télécharger le Hub v0.1](https://github.com/LuKZyR/LuKZyR-HUB/releases/tag/HUB) · [Installation](docs/installation.md) · [Assistance](https://github.com/LuKZyR/LuKZyR-HUB/issues)
 
 </div>
 
@@ -27,11 +27,11 @@ LuKZyR HUB est un lanceur Windows destiné à centraliser les applications de l'
 
 ## Télécharger
 
-La build de référence est **0.9.5**, pour Windows x64. La publication de l'exécutable dans [GitHub Releases](https://github.com/LuKZyR/LuKZyR-HUB/releases) reste à effectuer.
+La [version publique v0.1](https://github.com/LuKZyR/LuKZyR-HUB/releases/tag/HUB) est disponible pour **Windows x64**. Elle contient la build **0.9.5**. Le fichier public s’appelle `LuKZyR-Hub-0.1.exe`.
 
 Consultez le [guide d'installation](docs/installation.md) pour vérifier l'intégrité de votre téléchargement.
 
-> Préversion : le comportement et la compatibilité n'ont pas été validés par des essais Windows lors de la mise en place de ce dépôt.
+> Version de test : la publication ne vaut pas validation sur Windows. Les essais d’installation, de mise à jour et de suppression restent à confirmer.
 
 ## Documentation
 
