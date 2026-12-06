@@ -21,7 +21,7 @@ LuKZyR HUB est un lanceur Windows destiné à centraliser les applications de l'
 | Module | Objectif | État |
 | :--- | :--- | :--- |
 | [LuKZyR Optimisation](https://github.com/LuKZyR/LuKZyR-Optimisation) | Performance, maintenance et diagnostic Windows | Dépôt disponible |
-| Game Config | Profils graphiques pour Fortnite | En projet |
+| Game Config | Optimisation des paramètres graphiques et profils multijeux | En projet |
 | FPS Doctor | Analyse des frametimes et benchmarks | En projet |
 | Network | Diagnostic réseau et stabilité | En projet |
 
