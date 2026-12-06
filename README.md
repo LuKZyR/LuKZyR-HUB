@@ -1,2 +1,2 @@
 # LuKZyR-HUB
-LuKZyR HUB LAUNCHER
+LuKZyR HUB launcher
