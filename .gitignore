@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.user
+*.log
+.vs/
+.idea/
+bin/
+obj/
+dist/
+build/
+Thumbs.db
+.DS_Store
+# Binaires distribués via Releases
+*.exe
+*.msi
+*.pdb

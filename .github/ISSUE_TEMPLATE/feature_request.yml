@@ -1,0 +1,16 @@
+name: Proposer une amélioration
+description: Suggérer une fonctionnalité du Hub.
+title: "[Idée] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Description de la proposition
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Quel problème cette amélioration résout-elle ?
+    validations:
+      required: true
